@@ -1,0 +1,9 @@
+{
+  "name": "Text Humanization System",
+  "image": "mcr.microsoft.com/devcontainers/python:3.13",
+  "postCreateCommand": "pip install -r requirements.txt && python -m spacy download en_core_web_md",
+  "forwardPorts": [5000],
+  "portsAttributes": {
+    "5000": { "label": "Text Humanizer", "onAutoForward": "openBrowser" }
+  }
+}
