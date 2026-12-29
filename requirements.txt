@@ -1,0 +1,4 @@
+spacy>=3.8,<3.9
+lemminflect>=0.2.3
+flask>=3.0
+pytest>=8.0
